@@ -1,0 +1,10 @@
+{
+  "name": "mse-project",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix shop-app start",
+    "start": "npm --prefix shop-app start",
+    "build": "npm --prefix shop-app build",
+    "test": "npm --prefix shop-app test -- --watchAll=false"
+  }
+}
